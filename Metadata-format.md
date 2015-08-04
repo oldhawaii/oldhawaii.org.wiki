@@ -1,7 +1,7 @@
 ```javascript
 {
   "<id>": {
-    "type": **"image"**,
+    "type": "image",
     "source_name": "",
     "source_url": "",
     "title":,
@@ -16,7 +16,7 @@
     "thumbnail_height":,
   },
   "<id>": {
-    "type": **"audio"**,
+    "type": "audio",
     "source_name": "",
     "source_url": "",
     "title":,
