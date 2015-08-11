@@ -14,6 +14,8 @@
     "thumbnail_url":,
     "thumbnail_width":,
     "thumbnail_height":,
+    "latitude":,
+    "longitude":
   },
   "<id>": {
     "type": "audio",
@@ -25,6 +27,8 @@
     "published_date":,
     "audio_url":,
     "audio_length":,
+    "latitude":,
+    "longitude":
   }
 }
 ```
